@@ -1,0 +1,8 @@
+Why is Java called robust and interpreted? Explain.
+
+Java is robust language because it uses the 90% in the java is Try and catch to handle the 
+ckecked and unchecked exception at runtime and compile time.
+
+Java is interpreted language because it interpreted at runtime with the help
+of JIT  (Just in time).
+ 

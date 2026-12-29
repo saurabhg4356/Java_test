@@ -1,0 +1,55 @@
+In a text file, explain wrapper classes, autoboxing and dynamic method
+dispatch
+
+Wrapper is define as to convert primitive datatype to class datatype 
+primitive datatype eg:
+int,float,double,....
+Class Datatype :
+Integer, Double, Float,...
+uses example of this:
+int a = 10;
+Integer integer = new Integer(a);
+syso(integer);
+
+In Wrapper class we also have autoboxing:
+It is use to covert primitive datatype value to class datatype value;
+
+Dynamic Method Dispatcher :
+It means with the help of the parent class referencing child class and
+ giving call to the Overriding method and it also known as the 
+ Runtime polymorphism :
+ Just like:
+ It call the function at the runtime:
+ 
+ 
+ class Price{
+	void price(double price) {
+		System.out.println(price);
+	}
+}
+class Bike extends Price{
+	@Override
+	void price(double price) {
+		// TODO Auto-generated method stub
+		System.out.println("car Price"+price);
+	}
+}
+class Cars extends Price{
+	@Override
+	void price(double price) {
+		// TODO Auto-generated method stub
+		System.out.println("Car price "+price);
+	}
+}
+ 
+ class Main{
+ 	public static void main(String[] args){
+ 	Price price;
+ 	Car car = new Car();
+ 	car.price(30000);
+ 	Bike bike = new Bike();
+ 	bike.price(200000);
+ 	}
+ 	}
+
+ 
